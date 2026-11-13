@@ -1,24 +1,24 @@
-# 🎵 Abel Music Search Application
+#  Abel Music Search Application
 
 A professional, high-performance music search and video streaming application named **Abel Music Search Application**. Built with React, modern CSS design systems, YouTube Data API v3, and complete landscape/portrait mobile responsiveness.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🎧 **Branded Application**: Full branding as **Abel Music Search Application**.
-- 🔍 **Real-Time YouTube Music Search**: Fast search with automatic query debouncing, total results counter, and pagination ("Load More").
-- 🎸 **Genre & Category Filtering**: Quick genre chips (Pop, Hip-Hop, R&B, Rock, Afrobeats, Electronic, Chill) and popular artist suggestions.
-- 📺 **HD Video Modal & Floating Player**: Watch official music videos in a high-definition overlay with theater mode support.
-- 🎛️ **Audio Player Bar**: Persistent bottom player featuring track progress scrubbing, precise timestamp formatting (`1:24` / `3:50`), volume slider, mute toggle, and Queue navigation (Next / Previous track).
-- ❤️ **Favorites Library**: Save favorite tracks with persistent local storage, "Play All Favorites" continuous queue, and clear actions.
-- 🔲 **Grid & List Layout Switcher**: Choose between clean list view or rich visual grid view.
-- 🌙 **Dark & Light Themes**: Smooth transitions between Dark Mode (deep obsidian & neon accent) and Light Mode (vibrant coral & clean paper).
-- 📱 **Landscape & Mobile Responsiveness**: Seamless experience across smartphones, tablets, laptops, and wide desktop screens in both portrait and landscape orientation.
+-  **Branded Application**: Full branding as **Abel Music Search Application**.
+-  **Real-Time YouTube Music Search**: Fast search with automatic query debouncing, total results counter, and pagination ("Load More").
+-  **Genre & Category Filtering**: Quick genre chips (Pop, Hip-Hop, R&B, Rock, Afrobeats, Electronic, Chill) and popular artist suggestions.
+-  **HD Video Modal & Floating Player**: Watch official music videos in a high-definition overlay with theater mode support.
+-  **Audio Player Bar**: Persistent bottom player featuring track progress scrubbing, precise timestamp formatting (`1:24` / `3:50`), volume slider, mute toggle, and Queue navigation (Next / Previous track).
+-  **Favorites Library**: Save favorite tracks with persistent local storage, "Play All Favorites" continuous queue, and clear actions.
+-  **Grid & List Layout Switcher**: Choose between clean list view or rich visual grid view.
+-  **Dark & Light Themes**: Smooth transitions between Dark Mode (deep obsidian & neon accent) and Light Mode (vibrant coral & clean paper).
+-  **Landscape & Mobile Responsiveness**: Seamless experience across smartphones, tablets, laptops, and wide desktop screens in both portrait and landscape orientation.
 
 ---
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 ### 1. Configure YouTube API Key
 The YouTube API key is configured in `.env`:
@@ -62,7 +62,7 @@ src/
 
 ---
 
-## 📱 Landscape & Responsive Testing
+##  Landscape & Responsive Testing
 
 The application includes explicit media queries for mobile and tablet landscape orientation:
 - `@media (orientation: landscape) and (max-height: 600px)`: Compact header and player dimensions maximize result visibility.

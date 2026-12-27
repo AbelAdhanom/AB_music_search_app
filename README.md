@@ -21,10 +21,6 @@ A professional, high-performance music search and video streaming application na
 ##  Setup & Installation
 
 ### 1. Configure YouTube API Key
-The YouTube API key is configured in `.env`:
-```env
-REACT_APP_YOUTUBE_API_KEY=AIzaSyBEiXKHdxZTQupcOQSDCSCIcb-CdbTLTok
-```
 
 ### 2. Install Dependencies & Start
 
